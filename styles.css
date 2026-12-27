@@ -30,7 +30,7 @@
   --border: #e5e5e5;
   --accent: #2563eb;
   --active: #16a34a;
-  --tab: #000000;
+  --tab: #1b1b1e;
   --tab-alt: #ffffff;
   --max-width: 960px;
 }
@@ -45,7 +45,7 @@
     --accent: #6ea8fe;
     --active: #4ade80;
     --tab: #ffffff;
-    --tab-alt: #000000;
+    --tab-alt: #1b1b1e;
   }
 }
 
@@ -58,7 +58,7 @@
   --accent: #6ea8fe;
   --active: #4ade80;
   --tab: #ffffff;
-  --tab-alt: #000000;
+  --tab-alt: #1b1b1e;
 }
 
 :root[data-theme="light"] {
@@ -69,7 +69,7 @@
   --border: #e5e5e5;
   --accent: #2563eb;
   --active: #16a34a;
-  --tab: #000000;
+  --tab: #1b1b1e;
   --tab-alt: #ffffff;
 }
 
