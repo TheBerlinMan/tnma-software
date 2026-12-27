@@ -14,6 +14,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "TNMA Bubble";
+  src: url("assets/fonts/tnma-bubble.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg: #ffffff;
   --fg: #1a1a1a;
@@ -22,6 +30,8 @@
   --border: #e5e5e5;
   --accent: #2563eb;
   --active: #16a34a;
+  --tab: #000000;
+  --tab-alt: #ffffff;
   --max-width: 960px;
 }
 
@@ -34,6 +44,8 @@
     --border: #3d3d41;
     --accent: #6ea8fe;
     --active: #4ade80;
+    --tab: #ffffff;
+    --tab-alt: #000000;
   }
 }
 
@@ -45,6 +57,8 @@
   --border: #3d3d41;
   --accent: #6ea8fe;
   --active: #4ade80;
+  --tab: #ffffff;
+  --tab-alt: #000000;
 }
 
 :root[data-theme="light"] {
@@ -55,6 +69,8 @@
   --border: #e5e5e5;
   --accent: #2563eb;
   --active: #16a34a;
+  --tab: #000000;
+  --tab-alt: #ffffff;
 }
 
 * {
@@ -77,23 +93,46 @@ body {
 }
 
 .site-header {
-  padding: 4rem 0 1rem;
+  --wordmark-size: clamp(1.4rem, 7.5vw, 2.75rem);
+  padding: 0 0 1rem;
 }
 
 .header-top {
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 1.5rem;
 }
 
-.site-header h1 {
+/* Two tabs hanging from the top of the page: TNMA and SOFTWARE, in opposite
+   colours that swap between light and dark mode. */
+.wordmark {
   margin: 0;
-  font-size: 2rem;
-  font-weight: 600;
   display: flex;
-  align-items: center;
-  gap: 0.6rem;
+  font-family: "TNMA Bubble", "Barlow", sans-serif;
+  font-size: var(--wordmark-size);
+  font-weight: 400;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.wordmark-tab {
+  padding: 1.1em 0.45em 0.4em;
+  border: 1px solid var(--border);
+  border-top: 0;
+  border-radius: 0 0 0.4em 0.4em;
+  transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
+}
+
+.wordmark-tab--tnma {
+  background: var(--tab);
+  border-color: var(--tab);
+  color: var(--tab-alt);
+}
+
+.wordmark-tab--software {
+  background: var(--tab-alt);
+  color: var(--tab);
 }
 
 .header-description {
@@ -105,21 +144,15 @@ body {
   transition: color 0.35s ease;
 }
 
-.header-meta {
-  margin: 0.1rem 0 0;
+.site-footer {
+  padding: 0 0 2rem;
+}
+
+.footer-meta {
+  margin: 0;
   color: var(--muted);
   font-size: 0.8rem;
   transition: color 0.35s ease;
-}
-
-.logo-mark {
-  height: 1.5rem;
-  width: auto;
-}
-
-.logo-mark path {
-  fill: currentColor;
-  transition: fill 0.35s ease;
 }
 
 .theme-toggle {
@@ -128,6 +161,9 @@ body {
   justify-content: center;
   width: 2.25rem;
   height: 2.25rem;
+  /* Lines the button up with the middle of the wordmark's letters. */
+  margin-bottom: calc(var(--wordmark-size) * 0.96 - 1.125rem);
+  flex-shrink: 0;
   padding: 0;
   border: 1px solid var(--border);
   border-radius: 50%;
