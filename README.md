@@ -30,6 +30,8 @@ Copy this block inside `<section class="project-grid">` in `index.html`, then up
 - Leave out the GitHub `icon-link` if the source isn't public.
 - `card-deployed` is the date the project first went live. It stays at the bottom of the card.
 
+- On phones the cover becomes a small square, cropped from its centre. If the logo ends up too small or off-centre, set `style="--thumb-scale: 1.9; --thumb-position: 68% 50%"` on the `<img>`.
+
 Drop a cover image (ideally 640x360 or 16:9) into `assets/images/`.
 
 ## Contact form
