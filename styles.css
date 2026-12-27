@@ -93,7 +93,7 @@ body {
 }
 
 .site-header {
-  --wordmark-size: clamp(1.4rem, 7.5vw, 2.75rem);
+  --wordmark-size: clamp(1.1rem, 5vw, 1.75rem);
   padding: 0 0 1rem;
 }
 
@@ -117,7 +117,7 @@ body {
 }
 
 .wordmark-tab {
-  padding: 1.1em 0.45em 0.4em;
+  padding: 1.1em 1.4em 0.5em;
   border: 1px solid var(--border);
   border-top: 0;
   border-radius: 0 0 0.4em 0.4em;
@@ -162,7 +162,7 @@ body {
   width: 2.25rem;
   height: 2.25rem;
   /* Lines the button up with the middle of the wordmark's letters. */
-  margin-bottom: calc(var(--wordmark-size) * 0.96 - 1.125rem);
+  margin-bottom: calc(var(--wordmark-size) * 1.06 - 1.125rem);
   flex-shrink: 0;
   padding: 0;
   border: 1px solid var(--border);
