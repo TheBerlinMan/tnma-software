@@ -32,7 +32,7 @@ Copy this block inside `<section class="project-grid">` in `index.html`, then up
 </article>
 ```
 
-- Under the name, `<p class="card-meta">` holds the URL and the date the project first went live. Copy it from an existing card in `index.html`.
+- Under the name, `<p class="card-meta">` holds the URL and, under it, the labelled date the project first went live (`Deployed:`). Copy it from an existing card in `index.html`.
 - `tag-type` (Website/App) and the icon-links sit together on the left; `tag-status` sits opposite on the right.
 - `tag-status` add `is-active` for a live green dot, or omit it for a muted "Inactive" state.
 - Websites get the globe icon-link; apps get the globe and/or the GitHub icon-link, whichever apply.
