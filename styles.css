@@ -37,7 +37,6 @@
   --card-bg: #fafafa;
   --border: #e5e5e5;
   --accent: #2563eb;
-  --active: #16a34a;
   --tab: #1b1b1e;
   --tab-alt: #ffffff;
   --max-width: 960px;
@@ -51,8 +50,7 @@
     --card-bg: #2c2c31;
     --border: #3d3d41;
     --accent: #6ea8fe;
-    --active: #4ade80;
-    --tab: #ffffff;
+      --tab: #ffffff;
     --tab-alt: #1b1b1e;
   }
 }
@@ -64,7 +62,6 @@
   --card-bg: #2c2c31;
   --border: #3d3d41;
   --accent: #6ea8fe;
-  --active: #4ade80;
   --tab: #ffffff;
   --tab-alt: #1b1b1e;
 }
@@ -76,7 +73,6 @@
   --card-bg: #fafafa;
   --border: #e5e5e5;
   --accent: #2563eb;
-  --active: #16a34a;
   --tab: #1b1b1e;
   --tab-alt: #ffffff;
 }
@@ -263,81 +259,45 @@ body {
   flex: 1;
 }
 
-.card-tags {
+.card-title-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
   gap: 0.5rem;
-}
-
-.card-tags-left {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.25rem 0.65rem;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--muted);
-  transition: border-color 0.35s ease, color 0.35s ease;
-}
-
-.tag-status .status-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--muted);
-  transition: background-color 0.35s ease;
-}
-
-.tag-status.is-active {
-  color: var(--active);
-}
-
-.tag-status.is-active .status-dot {
-  background: var(--active);
 }
 
 .card-title {
   margin: 0;
   font-size: 1.15rem;
+  line-height: 1.3;
   font-weight: 600;
   transition: color 0.35s ease;
 }
 
-/* URL and launch date, stacked as one group under the project's name. */
-.card-meta {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.05rem;
-  margin: -0.6rem 0 0;
+/* Sits directly under the project's name. */
+.card-url {
+  display: block;
+  width: fit-content;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 300;
+  line-height: 1.35;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.35s ease;
+}
+
+.card-url:hover {
+  color: var(--hover-accent, var(--accent));
+}
+
+/* Card footer. The description grows, so this stays at the bottom. */
+.card-deployed {
+  margin: 0;
   color: var(--muted);
   font-size: 0.85rem;
   font-weight: 300;
   line-height: 1.35;
   transition: color 0.35s ease;
-}
-
-.card-meta a {
-  color: inherit;
-  text-decoration: none;
-  overflow-wrap: anywhere;
-}
-
-.card-meta a:hover {
-  color: var(--hover-accent, var(--accent));
 }
 
 .card-description {
@@ -348,20 +308,15 @@ body {
   transition: color 0.35s ease;
 }
 
-.card-links {
-  display: flex;
-  gap: 0.5rem;
-}
-
 .icon-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.25rem 0.5rem;
-  border: 1px solid var(--border);
+  padding: 0.5rem;
+  margin: -0.5rem;
   border-radius: 999px;
   color: var(--muted);
-  transition: border-color 0.35s ease, color 0.35s ease;
+  transition: color 0.35s ease;
 }
 
 .icon-link svg {
@@ -371,7 +326,6 @@ body {
 
 .icon-link:hover,
 .icon-link:focus-visible {
-  border-color: var(--hover-accent, var(--accent));
   color: var(--hover-accent, var(--accent));
 }
 
