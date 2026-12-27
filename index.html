@@ -28,7 +28,14 @@
         <span class="wordmark-tab wordmark-tab--tnma">TNMA</span>
         <span class="wordmark-tab wordmark-tab--software">Software</span>
       </h1>
-      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <div class="header-actions">
+      <button id="contact-open" class="header-button" type="button" aria-label="Contact me" title="Contact me" aria-haspopup="dialog">
+        <svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+          <path d="m22 7-10 6.5L2 7"></path>
+        </svg>
+      </button>
+      <button id="theme-toggle" class="header-button theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
         <svg class="icon icon-sun" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="5"></circle>
           <line x1="12" y1="1" x2="12" y2="3"></line>
@@ -44,6 +51,7 @@
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
         </svg>
       </button>
+      </div>
       </div>
       <p class="header-description">I make websites that feel good and applications that solve problems. With an education based in both logic and art, I bring a full-picture approach to my work. I focus on simplicity, performance, and user experience.</p>
     </div>
@@ -242,6 +250,27 @@
     </div>
   </footer>
 
+  <dialog id="contact" class="contact" aria-labelledby="contact-title" autofocus>
+    <h2 id="contact-title" class="contact-title">Get in touch</h2>
+    <form id="contact-form" class="contact-form">
+      <input class="contact-field" type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required maxlength="200" />
+      <input class="contact-field" type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required />
+      <textarea class="contact-field" name="message" placeholder="Message" aria-label="Message" required maxlength="5000" rows="5"></textarea>
+      <!-- Honeypot: must stay hidden and empty. The relay drops anything that fills it. -->
+      <div class="contact-honey" aria-hidden="true">
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" />
+      </div>
+      <!-- Cloudflare's spam check: empty unless it needs a click. -->
+      <div id="contact-check" class="contact-check"></div>
+      <button id="contact-send" class="contact-send" type="submit" disabled>Verifying…</button>
+    </form>
+    <p id="contact-status" class="contact-status" role="status"></p>
+    <button id="contact-close" class="contact-close" type="button" aria-label="Close" title="Close">
+      <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+  </dialog>
+
   <script src="script.js"></script>
+  <script src="contact.js"></script>
 </body>
 </html>

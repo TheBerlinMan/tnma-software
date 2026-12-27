@@ -38,6 +38,10 @@ Copy this block inside `<section class="project-grid">` in `index.html`, then up
 
 Drop a cover image (ideally 640x360 or 16:9) into `assets/images/`.
 
+## Contact form
+
+The envelope in the header opens a form (`contact.js`) that sends to [tnma-form-relay](https://github.com/TheBerlinMan/tnma-form-relay), form id `tnma-software-contact`. The relay only accepts it from `https://software.tnma.me`, so it can't send from a local or preview copy.
+
 ## Local preview
 
 ```

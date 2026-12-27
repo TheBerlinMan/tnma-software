@@ -33,7 +33,7 @@ function nextHue() {
   return hue;
 }
 
-const hoverColorTargets = [...cards, themeToggle];
+const hoverColorTargets = [...cards, ...document.querySelectorAll(".header-button")];
 hoverColorTargets.forEach((el) => {
   el.addEventListener("mouseenter", () => {
     el.style.setProperty("--hover-accent", `hsl(${nextHue()}, 70%, 60%)`);
