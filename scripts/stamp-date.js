@@ -14,8 +14,8 @@ const formatted = now.toLocaleDateString("en-US", {
 });
 
 const stamped = html.replace(
-  /<time datetime="[^"]*">[^<]*<\/time>/,
-  `<time datetime="${iso}">${formatted}</time>`
+  /Last updated <time datetime="[^"]*">[^<]*<\/time>/,
+  `Last updated <time datetime="${iso}">${formatted}</time>`
 );
 
 fs.writeFileSync(filePath, stamped);

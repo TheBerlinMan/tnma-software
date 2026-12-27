@@ -8,6 +8,14 @@
 
 @font-face {
   font-family: "Barlow";
+  src: url("assets/fonts/barlow-light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
   src: url("assets/fonts/barlow-semibold.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
@@ -306,6 +314,28 @@ body {
   font-size: 1.15rem;
   font-weight: 600;
   transition: color 0.35s ease;
+}
+
+/* URL and launch date, tucked under the project's name. */
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+  margin: -0.85rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 300;
+  transition: color 0.35s ease;
+}
+
+.card-meta a {
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.card-meta a:hover {
+  color: var(--hover-accent, var(--accent));
 }
 
 .card-description {

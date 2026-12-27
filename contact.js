@@ -78,6 +78,7 @@
 
   document.getElementById("contact-open").addEventListener("click", () => {
     dialog.showModal();
+    dialog.focus(); // not the first field: that pops up the keyboard on phones
     loadCheck();
   });
 
