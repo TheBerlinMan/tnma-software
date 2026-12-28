@@ -209,8 +209,12 @@ body {
   }
 }
 
+/* Each card sets --tint (its project's color) and --tint-fg (text that reads on it). */
 .card {
-  background: var(--card-bg);
+  --muted: color-mix(in srgb, var(--tint-fg, var(--fg)) 82%, var(--tint, var(--card-bg)));
+  --border: color-mix(in srgb, var(--tint-fg, var(--fg)) 18%, var(--tint, var(--card-bg)));
+  background: var(--tint, var(--card-bg));
+  color: var(--tint-fg, var(--fg));
   border: 1px solid var(--border);
   border-radius: 12px;
   overflow: hidden;
@@ -287,7 +291,8 @@ body {
 }
 
 .card-url:hover {
-  color: var(--hover-accent, var(--accent));
+  color: inherit;
+  text-decoration: underline;
 }
 
 /* Card footer. The description grows, so this stays at the bottom. */
@@ -326,7 +331,7 @@ body {
 
 .icon-link:hover,
 .icon-link:focus-visible {
-  color: var(--hover-accent, var(--accent));
+  color: inherit;
 }
 
 .header-button:focus-visible,

@@ -7,7 +7,7 @@ Plain HTML/CSS/JS portfolio site linking out to projects I've built. No dependen
 Copy this block inside `<section class="project-grid">` in `index.html`, then update the image, title, description, and link:
 
 ```html
-<article class="card">
+<article class="card" style="--tint: #cbc07a; --tint-fg: #1b1b1e">
   <div class="card-image-wrap">
     <img class="card-image" src="assets/images/project-6.svg" alt="Cover image for Project Six" loading="lazy" />
   </div>
@@ -27,6 +27,7 @@ Copy this block inside `<section class="project-grid">` in `index.html`, then up
 </article>
 ```
 
+- `--tint` is the project's color and fills the card. `--tint-fg` is the text on it: `#1b1b1e` on light colors, `#ffffff` on dark ones.
 - Leave out the GitHub `icon-link` if the source isn't public.
 - `card-deployed` is the date the project first went live. It stays at the bottom of the card.
 
